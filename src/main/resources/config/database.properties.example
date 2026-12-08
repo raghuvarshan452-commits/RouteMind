@@ -1,0 +1,10 @@
+# RouteMind Database Configuration Example
+# Copy this file to:
+#   src/main/resources/config/database.properties
+# (or config/database.properties in the working directory)
+# and fill in your local MySQL 8 credentials.
+# Never commit database.properties containing real credentials to Git.
+
+db.url=jdbc:mysql://localhost:3306/routemind_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Kolkata&rewriteBatchedStatements=true
+db.username=
+db.password=

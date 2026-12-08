@@ -1,0 +1,64 @@
+# Maven & Temporary Build Files
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+*.class
+*.jar
+*.war
+*.ear
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE-Specific Temporary Files (Eclipse, IntelliJ IDEA, VS Code)
+.classpath
+.project
+.settings/
+bin/
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.vscode/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Extracted / Processed GTFS Artifacts (keep original datasets/incoming/)
+datasets/extracted/*
+datasets/processed/*
+!datasets/extracted/.gitkeep
+!datasets/processed/.gitkeep
+
+# Local Database Files
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.trace.db
+
+# Environment Files, Credentials & API Keys (never commit real secrets)
+.env
+.env.*
+!.env.example
+src/main/resources/config/database.properties
+config/database.properties
+*.local.properties
+*.pem
+*.key
+*.p12
+*.jks
+*credentials*
+*secret*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
